@@ -1,0 +1,15 @@
+e43e1ab HEAD@{0}: commit: Actualiza main antes de integrar A
+60e0ba2 HEAD@{1}: checkout: moving from main to main
+60e0ba2 HEAD@{2}: checkout: moving from feature-b to main
+1dc11a7 HEAD@{3}: commit: Añade funcionalidad B
+60e0ba2 HEAD@{4}: checkout: moving from main to feature-b
+60e0ba2 HEAD@{5}: checkout: moving from main to main
+60e0ba2 HEAD@{6}: checkout: moving from feature-a to main
+297b450 HEAD@{7}: commit: Añade funcionalidad A
+60e0ba2 HEAD@{8}: checkout: moving from main to feature-a
+60e0ba2 HEAD@{9}: commit: Commit inicial
+444f270 HEAD@{10}: clone: from github.com:IES-Torrevigia-FP/actividad-6-10-git-log-git-reflog-leer-historial-commits-i-am-dum.git
+
+git log muestra el historial de commits de la rama actual y el
+reflog muestra todos los movimientos de HEAD y commits no
+visibles en la rama como los eliminados

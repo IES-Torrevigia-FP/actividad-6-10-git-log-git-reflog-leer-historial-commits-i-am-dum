@@ -1,0 +1,7 @@
+60e0ba2 HEAD@{2}: checkout: moving from feature-b to main
+
+git brach feature-b-recuperada 60e0ba2
+
+es util si borras una rama por error
+porque puedes verlos todos, permitiendo recuperar
+commits de ramas borradas
